@@ -21,3 +21,10 @@
     display: block;
     border: 1px solid var(--line);
 }
+/* RU / EN language selector */
+.language-switch{display:inline-flex;align-items:center;gap:2px;padding:3px;border:1px solid var(--line);border-radius:5px;flex-shrink:0}
+.language-switch button{border:0;border-radius:3px;background:transparent;color:var(--muted);font-size:10px;font-weight:700;letter-spacing:.4px;padding:5px 7px;cursor:pointer;line-height:1.2}
+.language-switch button:hover{color:var(--text)}
+.language-switch button[aria-pressed="true"]{background:var(--panel2);color:var(--accent2)}
+@media(max-width:850px){.main-nav{gap:15px}.main-nav a{font-size:10px}.header-inner{gap:18px}}
+@media(max-width:680px){.header-inner{gap:8px}.language-switch{margin-left:0}.language-switch button{padding:5px 6px}.header-resume{white-space:nowrap}.main-nav{gap:0}}
